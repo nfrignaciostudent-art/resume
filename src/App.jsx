@@ -24,15 +24,15 @@ const ContactContent = () => (
   <div className="contact-details">
     <div>
       <h4>Address</h4>
-      <p>City of San Fernando, Pampanga</p>
+      <p>Blk 16 Lot 10 Honeysuckle St., Ajoya, Mexico, Pampanga 2021</p>
     </div>
     <div>
       <h4>Phone</h4>
-      <p>+63 912 345 6789</p>
+      <p>+63 9270861292</p>
     </div>
     <div>
       <h4>E-mail</h4>
-      <p>n.ignacio.student@ua.edu.ph</p>
+      <p>nfrignacio.student@ua.edu.ph</p>
     </div>
   </div>
 );
